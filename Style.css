@@ -1,0 +1,314 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.header .logo img{
+    height: 33px;
+    width: 33px;
+    border-radius: 50%;
+}
+.logo{
+    display: flex;
+}
+
+.searchBar img{
+    height: 35px;
+    width: 35px;
+}
+.searchBar{
+    display: flex;
+}
+.searchBar input{
+    width: 350px;
+
+}
+.account img{
+    height: 35px;
+    width: 35px;
+    border-radius: 50%;
+}
+.account{
+    display: flex;
+    gap: 20px;
+}
+
+.profile{
+    position: relative;
+    display: inline-block;
+    
+}
+
+.dropdown1{
+    background-color: aliceblue;
+    position: absolute;
+    top: 42px;
+    right: 0px;
+    width: 180px;
+    line-height: 30px;
+    display: none;
+    border-radius: 08px;
+    padding: 5px;
+
+}
+.profile:hover .dropdown1{
+    display: block;
+
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    background-color: aqua;
+    padding: 10px 30px;
+}
+ .nav{
+    background-color: rgb(22, 22, 22);
+    color: white;
+    display: flex;
+    justify-content: left;
+  
+    gap: 50px;
+ }
+ .departments{
+    position: relative;
+    
+ }
+ .allDepartment img{
+    height: 30px;
+    width: 30px;
+ }
+
+ .allDepartment{
+    padding: 7px;
+    display: flex;
+    
+ }
+  .dropdown2{
+    background-color: aliceblue;
+    color: black;
+    padding-left: 15px;
+    position: absolute;
+    top: 45px;
+    left: 0px;
+    width: 250px;
+    line-height: 48px;
+    display: none;
+}
+.dropdown2 h4{
+    color: rgb(195, 172, 89);
+}
+
+ .departments:hover .dropdown2{
+    display: block;
+  
+    z-index: 10;
+
+ }
+
+
+ .allDepartment h4{
+    margin-top: 7px;
+ }
+
+ .nav ul{
+    list-style-type: none;
+    display: flex;
+    
+    
+    
+ }
+ .nav li{
+    border-right: 1px solid rgb(144, 142, 142);
+    
+    width: 130px;
+    display: flex;
+ 
+    justify-content: center;
+    align-items: center;
+    
+ }
+ #home{
+    background-color: rgb(246, 190, 113);
+ }
+
+.mainContent{
+    display: flex;
+    background-color: antiquewhite;
+}
+ .mainContent img{
+    background-color: rgb(225, 194, 157);
+    height: 600px;
+    width: 100%;
+ }
+ .content{
+    position: absolute;
+    margin-top: 270px;
+    margin-right: 950px;
+    padding: 4px;
+    font-family: arial;
+ }
+.content h1{
+    font-size: 45px;
+    font-family: 'Times New Roman';
+    margin-bottom: 15px;
+}
+.content #clothing{
+    color: rgb(231, 170, 91);
+}
+.content button{
+    width: 110px;
+    height: 27px;
+    border-radius: 8px;
+    background-color: rgb(235, 167, 79);
+    color: white;
+    margin-top: 20px;
+    border: none;
+
+}
+
+.footer{
+    background-color: rgb(226, 228, 231);
+    padding: 4px;
+}
+.womensWear{
+    background-color: rgb(204, 206, 208);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    height: 50px;
+    font-family: arial;
+}
+#wear{
+    color: rgb(209, 153, 79);
+}
+
+.footer p{
+    margin-top: 25px;
+}
+
+.items{
+    display: flex;margin-top: 5px;;
+    margin-top: 20px;
+  
+}
+.Discover{
+    padding: 30px;
+    margin-top: 10px;
+    margin-right: 10px;
+}
+.Discover img{
+    height: 400px;
+    width: 350px;
+    border-radius: 8px;
+
+}
+.womens{
+    position: absolute;
+    margin: 130px 60px;;
+    color: white;
+    font-family: arial;
+}
+.womens button{
+    border: 1px solid white;
+    border-radius: 13px;
+    height: 25px;
+    width: 150px;
+    background: none;
+    color: white;
+
+}
+.womens h2{
+    margin-bottom: 15px;
+    margin-left: 25px;
+}
+
+.Shoping{
+
+    width: 100%;
+}
+
+.Shoping h3{
+    text-align: center;
+    text-decoration: underline;
+}
+.Shoping .OrderNow{
+    display: flex;
+    padding: 50px;
+    width: 100%;
+    justify-content: space-between;
+  
+  
+
+}
+.dress img{
+
+    height: 200px;
+    width: 180px;
+    margin: 20px 45px;
+}
+.point img{
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    position: absolute;
+    margin-top: 20px;
+    margin-left:70px;
+}
+.payment img{
+    height: 20px;
+    width: 25px;
+
+}
+.order{
+    background-color: white;
+    border-radius: 13px;
+    height: 340px;
+    
+}
+
+.order h4{
+    text-decoration: bold;
+    margin-left:20px ;
+}
+.payment{
+    display: flex;
+    
+}
+.payment h4{
+    margin: 0px;;
+}
+.order p{
+    margin-top: 0px;
+    margin-left: 20px;
+}
+
+.pay{
+    display: flex;
+    margin-top: 10px;
+    margin-left: 5px;
+}
+.pay button{
+    margin-left: 65px;
+    width: 100px;
+    height: 25px;
+    background-color: rgb(220, 100, 45);
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+
+.Shoping{
+    text-align: center;
+}
+.Shoping .show button{
+    height: 30px;
+    width: 200px;
+    border-radius: 12px;
+    background-color: rgb(232, 132, 65);
+    color: white;
+    border: none;
+    margin-bottom: 20px;
+}
